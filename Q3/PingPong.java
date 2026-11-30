@@ -14,6 +14,11 @@ public class PingPong {
 
         int[] message = new int[1];
 
+        if(rank == 0)
+        {
+
+        }
+
     }
 
 }
