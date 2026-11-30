@@ -42,6 +42,8 @@ public class PingPong {
             );
 
             message[0]++;
+
+            System.out.println("Value = " + message[0]);
         }
 
     }
