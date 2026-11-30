@@ -40,6 +40,8 @@ public class PingPong {
                 0,
                 0
             );
+
+            message[0]++;
         }
 
     }
