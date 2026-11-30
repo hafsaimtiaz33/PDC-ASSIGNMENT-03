@@ -12,6 +12,8 @@ public class PingPong {
         rank = MPI.COMM_WORLD.Rank();
         size = MPI.COMM_WORLD.Size();
 
+        int[] message = new int[1];
+
     }
 
 }
