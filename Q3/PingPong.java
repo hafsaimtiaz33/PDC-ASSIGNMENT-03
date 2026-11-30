@@ -16,7 +16,7 @@ public class PingPong {
 
         if(rank == 0)
         {
-
+            message[0] = 0;
         }
 
     }
