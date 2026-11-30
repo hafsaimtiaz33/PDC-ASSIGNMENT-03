@@ -7,6 +7,7 @@ public class PingPong {
         MPI.Init(args);
 
         int rank;
+        int size;
 
     }
 
