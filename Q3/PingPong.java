@@ -32,7 +32,14 @@ public class PingPong {
 
         else if(rank == 1)
         {
-
+            MPI.COMM_WORLD.Recv(
+                message,
+                0,
+                1,
+                MPI.INT,
+                0,
+                0
+            );
         }
 
     }
