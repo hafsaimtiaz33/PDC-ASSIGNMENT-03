@@ -28,6 +28,17 @@ public class PingPong {
                 1,
                 0
             );
+
+            MPI.COMM_WORLD.Recv(
+                message,
+                0,
+                1,
+                MPI.INT,
+                1,
+                0
+            );
+
+            System.out.println("Final Value = " + message[0]);
         }
 
         else if(rank == 1)
