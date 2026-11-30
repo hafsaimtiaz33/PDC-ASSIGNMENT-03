@@ -19,6 +19,15 @@ public class PingPong {
             message[0] = 0;
 
             System.out.println("Process 0 started");
+
+            MPI.COMM_WORLD.Send(
+                message,
+                0,
+                1,
+                MPI.INT,
+                1,
+                0
+            );
         }
 
     }
