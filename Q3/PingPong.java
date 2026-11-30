@@ -10,6 +10,7 @@ public class PingPong {
         int size;
 
         rank = MPI.COMM_WORLD.Rank();
+        size = MPI.COMM_WORLD.Size();
 
     }
 
