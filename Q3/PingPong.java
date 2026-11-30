@@ -44,6 +44,15 @@ public class PingPong {
             message[0]++;
 
             System.out.println("Value = " + message[0]);
+
+            MPI.COMM_WORLD.Send(
+                message,
+                0,
+                1,
+                MPI.INT,
+                0,
+                0
+            );
         }
 
     }
