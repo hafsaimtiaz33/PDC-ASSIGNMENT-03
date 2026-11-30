@@ -30,6 +30,11 @@ public class PingPong {
             );
         }
 
+        else if(rank == 1)
+        {
+
+        }
+
     }
 
 }
