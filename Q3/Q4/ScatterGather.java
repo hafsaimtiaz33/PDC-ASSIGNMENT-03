@@ -19,6 +19,8 @@ public class ScatterGather {
 
             sendbuf[0] = 1;
             sendbuf[1] = 2;
+            sendbuf[2] = 3;
+            sendbuf[3] = 4;
 
         }
 
