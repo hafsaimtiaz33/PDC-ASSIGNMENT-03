@@ -29,5 +29,9 @@ public class ScatterGather {
 
             System.out.println();
         }
+
+        MPI.COMM_WORLD.Scatter(
+        );
+
     }
 }
