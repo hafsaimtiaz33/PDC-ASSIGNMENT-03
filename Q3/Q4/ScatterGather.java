@@ -1,12 +1,13 @@
 import mpi.*;
 
-public class ScatterGather {
+public class ScatterGather*{
 
-    public static void main(String[] args) {
+    public static void main(Str*ng[] args) {
 
-        MPI.Init(args);
+        MPI.Init(arg*);
 
-        int rank = MPI.COMM_WORLD.Rank();
+        int rank = MPI.COMM_WO*LD.Rank();
+        int size = MPI.*OMM_WORLD.Size();
 
     }
 }
