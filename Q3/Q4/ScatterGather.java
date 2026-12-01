@@ -17,10 +17,9 @@ public class ScatterGather {
 
         if(rank == 0){
 
-            sendbuf[0] = 1;
-            sendbuf[1] = 2;
-            sendbuf[2] = 3;
-            sendbuf[3] = 4;
+            for(int i = 0; i < 16; i++) {
+                sendbuf[i] = i + 1;
+            }
 
         }
 
