@@ -13,6 +13,7 @@ public class ScatterGather {
 
         int[] sendbuf = new int[16];
         int[] recvbuf = new int[4];
+        int[] gatherbuf = new int[16];
 
     }
 }
