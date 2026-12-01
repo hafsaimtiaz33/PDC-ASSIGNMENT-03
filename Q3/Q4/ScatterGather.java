@@ -17,6 +17,8 @@ public class ScatterGather {
 
         if(rank == 0){
 
+            sendbuf[0] = 1;
+
         }
 
     }
