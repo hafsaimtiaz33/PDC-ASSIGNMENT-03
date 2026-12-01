@@ -12,6 +12,7 @@ public class ScatterGather {
         System.out.println("Process Rank: " + rank);
 
         int[] sendbuf = new int[16];
+        int[] recvbuf = new int[4];
 
     }
 }
