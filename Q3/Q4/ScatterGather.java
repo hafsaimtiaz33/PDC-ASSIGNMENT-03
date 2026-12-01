@@ -21,6 +21,8 @@ public class ScatterGather {
                 sendbuf[i] = i + 1;
             }
 
+            System.out.println("Original Data");
+
         }
 
     }
