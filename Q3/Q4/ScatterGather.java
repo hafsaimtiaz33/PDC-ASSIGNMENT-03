@@ -1,5 +1,5 @@
-package Q4;
+import mpi.*;
 
 public class ScatterGather {
-    
+
 }
