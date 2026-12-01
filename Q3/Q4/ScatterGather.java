@@ -23,7 +23,11 @@ public class ScatterGather {
 
             System.out.println("Original Data");
 
-        }
+            for(int i = 0; i < 16; i++) {
+                System.out.print(sendbuf[i] + " ");
+            }
 
+            System.out.println();
+        }
     }
 }
