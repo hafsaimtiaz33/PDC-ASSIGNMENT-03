@@ -15,5 +15,9 @@ public class ScatterGather {
         int[] recvbuf = new int[4];
         int[] gatherbuf = new int[16];
 
+        if(rank == 0){
+
+        }
+
     }
 }
